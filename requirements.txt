@@ -1,0 +1,21 @@
+# --- core RAG ---
+pymupdf
+langchain-text-splitters
+langgraph
+chromadb
+fastembed          # local embeddings + reranker (ONNX, no PyTorch needed)
+rank-bm25
+openai             # OpenAI-compatible client, used for Groq / OpenRouter / HF router
+python-dotenv
+pydantic
+
+# --- web app ---
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+itsdangerous
+
+# --- dev ---
+pytest
+httpx             # needed by FastAPI's TestClient

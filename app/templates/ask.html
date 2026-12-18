@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Ask{% endblock %}
+{% block page %}ask{% endblock %}
+{% block content %}
+<h1>Ask your documents</h1>
+<section class="card">
+  <form id="ask-form" class="row">
+    <input id="question" maxlength="500" placeholder="e.g. What does a sudden draft drop indicate?" required autofocus>
+    <button type="submit" id="ask-button">Ask</button>
+  </form>
+  <p id="ask-message" class="muted" role="status"></p>
+</section>
+
+<div id="result" hidden>
+  <section class="card" id="answer-card">
+    <div class="row between"><h2>Answer</h2><span id="status-badge" class="badge"></span></div>
+    <p id="answer-text" class="answer"></p>
+    <p id="answer-note" class="muted"></p>
+  </section>
+
+  <section class="card">
+    <h2>Retrieved chunks (top 5)</h2>
+    <div id="chunks"></div>
+  </section>
+
+  <section class="card" id="metrics-card">
+    <h2>Metrics for this question</h2>
+    <p id="metric-note" class="muted"></p>
+    <div class="scroll" id="metric-wrap">
+      <table class="grid">
+        <thead><tr><th>Metric</th><th>Value</th><th>Basis</th><th>What it means</th></tr></thead>
+        <tbody id="metric-table"></tbody>
+      </table>
+      <h3>Counts</h3>
+      <table class="metrics"><tbody id="detail-metrics"></tbody></table>
+    </div>
+  </section>
+</div>
+{% endblock %}

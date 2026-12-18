@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Documents{% endblock %}
+{% block page %}documents{% endblock %}
+{% block content %}
+<h1>Your documents</h1>
+<p class="muted">Only you can see and search these files. PDFs only, up to {{ max_mb }} MB each.
+   Scanned PDFs without a text layer cannot be read.</p>
+<section class="card">
+  <form id="upload-form" class="row">
+    <input id="file-input" type="file" accept="application/pdf,.pdf" multiple required>
+    <button type="submit" id="upload-button">Upload</button>
+  </form>
+  <p id="upload-message" class="muted" role="status"></p>
+</section>
+<section class="card">
+  <table id="doc-table">
+    <thead><tr><th>File</th><th>Status</th><th>Pages</th><th>Chunks</th><th></th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p id="doc-empty" class="muted" hidden>No documents yet.</p>
+</section>
+{% endblock %}

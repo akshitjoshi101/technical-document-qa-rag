@@ -1,0 +1,30 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime data and local indexes
+storage/
+*.db
+*.sqlite
+*.sqlite3
+evaluation.csv
+
+# Local PDFs and downloaded model cache
+docs/*
+!docs/.gitkeep
+models/*
+!models/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
